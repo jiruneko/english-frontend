@@ -1,0 +1,34 @@
+import type { Config } from 'tailwindcss'
+
+export default {
+  darkMode: 'class',
+  content: [
+    './src/**/*.{ts,tsx}',
+    './content/**/*.{md,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        brand: {
+          50:  '#eef6ff',
+          100: '#d9eaff',
+          200: '#b9d7ff',
+          300: '#8ebcff',
+          400: '#5a97ff',
+          500: '#2d6bff', // メイン
+          600: '#1f50d6',
+          700: '#1b41ac',
+          800: '#183987',
+          900: '#162f6b',
+        },
+      },
+      boxShadow: {
+        soft: '0 8px 30px rgba(0,0,0,.06)',
+      },
+      borderRadius: {
+        'xl2': '1rem',
+      },
+    },
+  },
+  plugins: [require('@tailwindcss/typography')],
+} satisfies Config
